@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data Files (Avoid uploading heavy CSVs to GitHub)
+*.csv
+Fake.csv
+True.csv
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# IDE Settings (Optional but recommended)
+.vscode/
